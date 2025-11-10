@@ -2378,7 +2378,6 @@ def create_browser_use_agent_tab(webui_manager: WebuiManager):
                 type="messages",
                 height=500,
                 show_copy_button=True,
-                bubble_full_width=False,
             )
             
             gr.HTML("""
